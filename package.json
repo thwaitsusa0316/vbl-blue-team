@@ -1,0 +1,14 @@
+{
+  "name": "vbl-blue-team",
+  "version": "1.0.0",
+  "description": "VBL 002 Blue Team \u2014 Rogue Hug Defense (VBL-48ACDE)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.1"
+  }
+}
